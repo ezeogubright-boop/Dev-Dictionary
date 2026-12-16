@@ -1,0 +1,6 @@
+{
+  "name": "Dev Dictionary",
+  "description": "A universal tech dictionary covering software engineering, web, cloud, AI, design, databases, and cybersecurity with rich definitions, code examples, and offline search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
